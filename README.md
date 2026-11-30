@@ -7,5 +7,5 @@ new designs for the homepage
 - [https://biokiste.github.io/web-designs/org](/web-designs/org/)
 - [org/index.html](org/index.html)
 - [a](a/)
-- [b](a/)
-- [c](a/)
+- [b](b/)
+- [c](c/)
