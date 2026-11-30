@@ -1,0 +1,625 @@
+/*!***********************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[0].use[1]!./node_modules/postcss-loader/src/index.js??ruleSet[1].rules[0].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[0].use[3]!./assets/css/dev-c.scss ***!
+  \***********************************************************************************************************************************************************************************************************************************************/
+@charset "UTF-8";
+body:has(.druck) {
+  border-top: 0;
+  background: #ffffff;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.druck) {
+    scroll-behavior: smooth;
+  }
+}
+.druck {
+  --gelb: #ffff00;
+  --lachs: #f1979f;
+  --violett: #7375b6;
+  --gruen: #00a95c;
+  --gruen-hell: #3cc286;
+  --ink: #231f20;
+  --paper: #ffffff;
+  --rule: 2px;
+  --gap: clamp(1.25rem, 4vw, 3.5rem);
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Clarity City", "Century Gothic", system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 1.45;
+  -webkit-hyphens: auto;
+      -ms-hyphens: auto;
+          hyphens: auto;
+  overflow-wrap: break-word;
+  overflow-x: clip;
+}
+.druck h1, .druck h2, .druck h3, .druck h4 {
+  font-family: inherit;
+  font-weight: 600;
+  color: inherit;
+  -webkit-hyphens: manual;
+      -ms-hyphens: manual;
+          hyphens: manual;
+  margin: 0;
+}
+.druck p, .druck ul, .druck dl {
+  margin: 0 0 1.2em;
+}
+.druck a {
+  color: inherit;
+  display: inline;
+  min-height: 0;
+}
+.druck a:hover {
+  color: inherit;
+}
+.druck a:focus-visible,
+.druck summary:focus-visible,
+.druck main:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
+.druck main:focus-visible {
+  outline: none;
+}
+.druck address {
+  font-style: normal;
+}
+.druck img {
+  max-width: none;
+}
+
+.druck-wrap {
+  position: relative;
+  z-index: 1;
+  width: min(100% - 2.5rem, 70rem);
+  margin-inline: auto;
+}
+
+.druck-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  -webkit-clip-path: inset(50%);
+          clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.druck-skip {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: var(--ink);
+  color: var(--paper) !important;
+  text-decoration: none;
+}
+.druck-skip:focus {
+  top: 1rem;
+}
+
+.druck-unter {
+  display: inline-block;
+  font-size: 1.125rem;
+  line-height: 1.3;
+  padding-bottom: 0.3em;
+  border-bottom: var(--rule) solid var(--ink);
+  margin: 0.6em 0 0.9em !important;
+}
+
+.druck-link {
+  font-style: italic;
+  font-weight: 400;
+  text-decoration: none;
+  padding-bottom: 0.15em;
+  border-bottom: var(--rule) solid var(--ink);
+}
+.druck-link:hover {
+  text-decoration: none;
+  background: var(--gelb);
+}
+
+.druck-knopf,
+.druck a.druck-knopf {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  padding: 0.55em 1.15em;
+  border-radius: 0.4rem;
+  background: var(--gruen);
+  color: var(--ink);
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.druck-knopf:hover,
+.druck a.druck-knopf:hover {
+  background: var(--gruen-hell);
+  color: var(--ink);
+  text-decoration: none;
+}
+.druck-knopf:active,
+.druck a.druck-knopf:active {
+  translate: 0 1px;
+}
+
+@media (max-width: 30rem) {
+  .druck-kopf a.druck-knopf {
+    font-size: 0.9rem;
+    padding: 0.5em 0.8em;
+  }
+}
+.druck-knopf--gross,
+.druck a.druck-knopf--gross {
+  font-size: 1.25rem;
+  padding: 0.7em 1.4em;
+}
+
+.druck-s {
+  position: absolute;
+  z-index: 0;
+  height: auto;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+      -ms-user-select: none;
+          user-select: none;
+}
+
+.druck-plakat {
+  position: relative;
+  overflow: clip;
+  padding-bottom: clamp(3rem, 8vw, 7rem);
+}
+
+.druck-stempel {
+  position: absolute;
+  inset: 0;
+}
+
+.druck-s--gelb-ziegel {
+  width: clamp(9rem, 22vw, 23rem);
+  left: calc((100% - min(100%, 96rem)) / 2 + -0.04 * min(100%, 96rem));
+  top: clamp(2rem, 8vw, 7rem);
+  transform: rotate(-6deg);
+}
+
+.druck-s--lachs-stempel {
+  width: clamp(14rem, 40vw, 40rem);
+  right: calc((100% - min(100%, 96rem)) / 2 + -0.09 * min(100%, 96rem));
+  top: -6%;
+  transform: rotate(18deg);
+}
+
+.druck-s--lachs-streifen {
+  width: clamp(16rem, 42vw, 40rem);
+  left: calc((100% - min(100%, 96rem)) / 2 + -0.14 * min(100%, 96rem));
+  bottom: 4%;
+  transform: rotate(-3deg);
+}
+
+.druck-s--violett-gitter {
+  width: clamp(10rem, 26vw, 26rem);
+  right: calc((100% - min(100%, 96rem)) / 2 + -0.06 * min(100%, 96rem));
+  bottom: -5%;
+  transform: rotate(-24deg);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .druck-stempel .druck-s {
+    -webkit-animation: druck-stempeln 520ms cubic-bezier(0.2, 0.9, 0.3, 1) both;
+            animation: druck-stempeln 520ms cubic-bezier(0.2, 0.9, 0.3, 1) both;
+  }
+
+  .druck-s--gelb-ziegel {
+    -webkit-animation-delay: 60ms;
+            animation-delay: 60ms;
+  }
+
+  .druck-s--lachs-stempel {
+    -webkit-animation-delay: 180ms;
+            animation-delay: 180ms;
+  }
+
+  .druck-s--lachs-streifen {
+    -webkit-animation-delay: 300ms;
+            animation-delay: 300ms;
+  }
+
+  .druck-s--violett-gitter {
+    -webkit-animation-delay: 420ms;
+            animation-delay: 420ms;
+  }
+}
+@-webkit-keyframes druck-stempeln {
+  from {
+    opacity: 0;
+    scale: 1.12;
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+@keyframes druck-stempeln {
+  from {
+    opacity: 0;
+    scale: 1.12;
+  }
+  60% {
+    opacity: 1;
+  }
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+.druck-kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  background: none;
+  padding: 1.5rem 0 0;
+}
+.druck-kopf .druck-logo {
+  font-size: clamp(1.5rem, 4vw, 1.75rem);
+}
+
+.druck-logo,
+.druck a.druck-logo {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-decoration: none;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+.druck-logo:hover,
+.druck a.druck-logo:hover {
+  text-decoration: none;
+}
+
+.druck-logo-coop {
+  font-size: 0.5em;
+  align-self: stretch;
+  padding-bottom: 0.35em;
+  border-bottom: var(--rule) solid var(--ink);
+  margin-bottom: 0.15em;
+}
+
+.druck-logo-name {
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.druck-logo-ev {
+  display: inline-block;
+  font-style: italic;
+  font-weight: 400;
+  padding-bottom: 0.08em;
+  border-bottom: var(--rule) solid var(--ink);
+}
+
+.druck-logo--gross {
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  margin: 0;
+}
+.druck-logo--gross .druck-logo-coop {
+  font-size: 0.4em;
+}
+
+.druck-hero {
+  padding-top: calc(5.5rem + clamp(2rem, 7vw, 6rem));
+}
+
+.druck-lead {
+  font-size: clamp(1.2rem, 1.9vw, 1.45rem);
+  line-height: 1.45;
+}
+
+.druck-unter:has(.druck-emoji) {
+  position: relative;
+  margin-left: 1.6em !important;
+}
+
+.druck-emoji {
+  position: absolute;
+  right: 100%;
+  margin-right: 0.4em;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.druck-arbeit {
+  padding-top: clamp(4rem, 9vw, 7rem);
+}
+
+.druck-hero h1 {
+  font-size: clamp(2.25rem, 10.4vw, 8.6rem);
+  line-height: 0.98;
+  letter-spacing: 0.005em;
+  margin: 0 0 clamp(2rem, 6vw, 4.5rem);
+}
+.druck-hero h1 span {
+  display: block;
+}
+
+.druck-spalten {
+  display: grid;
+  grid-template-columns: 1fr;
+  -moz-column-gap: var(--gap);
+       column-gap: var(--gap);
+}
+.druck-spalten > div > :first-child {
+  margin-top: 0 !important;
+}
+@media (min-width: 48rem) {
+  .druck-spalten {
+    grid-template-columns: 1fr 1fr;
+  }
+  .druck-spalten > * {
+    max-width: 32rem;
+  }
+}
+
+.druck-werte {
+  list-style: none;
+  padding: 0;
+}
+.druck-werte li {
+  padding-left: 0.9em;
+  text-indent: -0.9em;
+}
+.druck-werte li::before {
+  content: "•";
+  display: inline-block;
+  width: 0.9em;
+  text-indent: 0;
+}
+
+.druck-teil {
+  position: relative;
+  overflow: clip;
+  padding-block: clamp(3rem, 6vw, 5.5rem);
+}
+
+.druck-titel {
+  font-size: clamp(2.25rem, 6.5vw, 5rem);
+  line-height: 1;
+  letter-spacing: 0.005em;
+  margin-bottom: clamp(1.75rem, 4vw, 3rem) !important;
+  max-width: 16ch;
+}
+
+.druck-s--violett-scherbe {
+  width: clamp(10rem, 24vw, 22rem);
+  left: calc((100% - min(100%, 96rem)) / 2 + -0.08 * min(100%, 96rem));
+  bottom: 6%;
+  transform: rotate(-150deg);
+}
+
+@media (max-width: 47.99rem) {
+  .druck-s--violett-scherbe {
+    width: 8rem;
+    top: 0.5rem;
+    bottom: auto;
+    left: auto;
+    right: -2.5rem;
+  }
+}
+.druck-regal {
+  display: grid;
+  grid-template-columns: 1fr;
+  -moz-column-gap: var(--gap);
+       column-gap: var(--gap);
+  margin-top: clamp(1.5rem, 4vw, 3rem) !important;
+  max-width: 62rem;
+}
+@media (min-width: 48rem) {
+  .druck-regal {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.druck-regal div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 0.7rem 0 0.45rem;
+  border-bottom: var(--rule) solid var(--ink);
+}
+.druck-regal dt {
+  font-weight: 400;
+  font-style: italic;
+}
+.druck-regal dd {
+  margin: 0;
+  font-size: 1.35rem;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.druck-ruf {
+  max-width: 34rem;
+  margin-top: clamp(2rem, 5vw, 3.5rem) !important;
+}
+
+.druck-s--lachs-rund {
+  width: clamp(12rem, 28vw, 26rem);
+  left: calc((100% - min(100%, 96rem)) / 2 + -0.08 * min(100%, 96rem));
+  top: 2%;
+  transform: rotate(-12deg);
+}
+
+.druck-stimmen {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr));
+  gap: clamp(2.5rem, 5vw, 4rem) var(--gap);
+  align-items: start;
+  font-size: 1rem;
+}
+
+.druck-stimme h3.druck-unter {
+  font-size: 1.35rem;
+  margin-top: 1rem !important;
+}
+.druck-stimme h4 {
+  font-size: 1rem;
+  font-style: italic;
+  font-weight: 400;
+  margin: 1.1em 0 0.35em;
+}
+.druck-stimme summary {
+  display: inline-block;
+  cursor: pointer;
+  font-style: italic;
+  font-weight: 400;
+  padding-bottom: 0.15em;
+  border-bottom: var(--rule) solid var(--ink);
+  list-style: none;
+}
+.druck-stimme summary::-webkit-details-marker {
+  display: none;
+}
+.druck-stimme summary:hover {
+  background: var(--gelb);
+}
+.druck-stimme details[open] summary {
+  margin-bottom: 0.4em;
+}
+
+.druck-foto {
+  display: block;
+  width: 7rem;
+  height: 7rem;
+  border-radius: 50%;
+  overflow: hidden;
+  isolation: isolate;
+}
+.druck-foto img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  filter: grayscale(1) contrast(1.15) brightness(1.08);
+  mix-blend-mode: multiply;
+}
+
+.druck-foto--gelb {
+  background: var(--gelb);
+}
+
+.druck-foto--lachs {
+  background: var(--lachs);
+}
+
+.druck-foto--violett {
+  background: var(--violett);
+}
+
+.druck-teil--laden {
+  padding-bottom: 0;
+}
+
+.druck-adresse {
+  font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+  margin-bottom: clamp(2rem, 5vw, 3rem);
+}
+.druck-adresse p {
+  margin-bottom: 0.5em;
+}
+
+.druck-karte {
+  background: var(--lachs);
+}
+.druck-karte img {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 14rem;
+  -o-object-fit: cover;
+     object-fit: cover;
+  filter: grayscale(1) brightness(1.2) contrast(1.25);
+  mix-blend-mode: multiply;
+}
+
+.druck-fuss {
+  position: relative;
+  overflow: clip;
+  padding-block: clamp(4rem, 10vw, 8rem) clamp(3rem, 6vw, 5rem);
+}
+
+.druck-fuss-inner {
+  display: grid;
+  gap: 3rem var(--gap);
+}
+@media (min-width: 48rem) {
+  .druck-fuss-inner {
+    grid-template-columns: 1fr auto;
+    align-items: end;
+  }
+}
+
+.druck-mitglieder p {
+  max-width: 24rem;
+}
+
+.druck-absender {
+  justify-self: end;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.druck-absender > * {
+  margin: 0;
+}
+
+.druck-web {
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.3rem;
+  margin-top: 1.6rem !important;
+  padding: 0 0 0.2em 3rem;
+  border-bottom: var(--rule) solid var(--ink);
+}
+
+.druck-klein {
+  margin-top: 1rem !important;
+  font-size: 0.95rem;
+  font-weight: 400;
+  text-align: right;
+}
+.druck-klein a {
+  font-style: italic;
+}
+
+.druck-s--gelb-streifen {
+  width: clamp(18rem, 48vw, 44rem);
+  left: calc((100% - min(100%, 96rem)) / 2 + -0.12 * min(100%, 96rem));
+  bottom: 2%;
+}
+
+.druck-s--violett-stempel {
+  width: clamp(12rem, 30vw, 28rem);
+  right: calc((100% - min(100%, 96rem)) / 2 + -0.15 * min(100%, 96rem));
+  top: -14%;
+  transform: rotate(-20deg);
+}
